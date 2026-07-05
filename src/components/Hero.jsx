@@ -1,4 +1,5 @@
 import './Hero.css';
+import { Typewriter } from 'react-simple-typewriter';
 
 const Hero = () => {
   return (
@@ -7,7 +8,17 @@ const Hero = () => {
         <h4 className="greeting">Hello, I'm</h4>
         <h1 className="name">Estiphanos Alemu</h1>
         <h2 className="title">
-          <span className="text-gradient">Full Stack Developer</span> & Android Engineer
+          <span className="text-gradient">
+            <Typewriter
+              words={['Full Stack Developer', 'Android Engineer', 'AI Enthusiast', 'Video Editor']}
+              loop={0}
+              cursor
+              cursorStyle='|'
+              typeSpeed={80}
+              deleteSpeed={50}
+              delaySpeed={1500}
+            />
+          </span>
         </h2>
         <p className="bio">
           Computer Science student at Jimma University with a passion for building beautiful, 
